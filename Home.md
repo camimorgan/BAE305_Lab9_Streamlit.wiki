@@ -1,0 +1,280 @@
+# Laboratory Report for Lab 9 of BAE305 Spring 2026
+
+# Lab 9 – Python and AI
+
+By: Evie Hamilton and Cami Morgan
+
+Submitted April 13, 2026
+
+# Introduction
+
+# Materials
+
+# Methods
+
+Task:
+
+Assembly:
+
+Tests:
+
+# Results
+
+Task:
+
+# Discussion
+
+# Conclusion
+
+
+
+
+
+
+
+
+
+
+
+part one stuff:
+
+
+"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
+
+"create a map that pinpoints every station in the database"
+
+insert screenshots here
+
+```
+
+import pandas as pd
+
+def get_unique_water_quality_locations(file_path):
+    """
+    Accesses a CSV database, filters for water quality sites, and displays
+    their unique location information.
+
+    Args:
+        file_path (str): The path to the CSV file containing station data.
+    """
+    try:
+        df = pd.read_csv(file_path)
+
+        # --- IMPORTANT: Please inspect your '/content/station.csv' file
+        # to identify the correct column names for filtering and location information. ---
+
+        # 1. Identify the column that indicates the 'type' of site
+        #    and the value that represents 'Water Quality'.
+        #    Common column names might be 'site_type', 'type', 'category', 'description', 'station_type', 'purpose'.
+        #    Common values might be 'Water Quality', 'WQ', 'Environmental Monitoring', 'Stream Gauge', etc.
+        #
+        #    Replace 'YOUR_SITE_TYPE_COLUMN_NAME' with the actual column name from your CSV.
+        #    Replace 'YOUR_WATER_QUALITY_VALUE' with the actual value used to identify water quality sites.
+        #    Example: site_type_column_name = 'station_type'
+        #             water_quality_value = 'Water Quality Monitoring'
+        site_type_column_name = 'station_type' # Placeholder: Please update this!
+        water_quality_value = 'Water Quality'  # Placeholder: Please update this!
+
+        # Filtering logic:
+        # We will attempt to filter if the column exists and contains the specified value.
+        water_quality_sites_df = pd.DataFrame()
+        if site_type_column_name in df.columns:
+            # Using .str.contains for a more flexible match (case-insensitive)
+            # If you need an exact match, use: df[df[site_type_column_name] == water_quality_value]
+            water_quality_sites_df = df[df[site_type_column_name].str.contains(water_quality_value, case=False, na=False)]
+
+            if water_quality_sites_df.empty:
+                print(f"Warning: No sites found matching '{water_quality_value}' in column '{site_type_column_name}'.")
+                print("If this is unexpected, please verify the column name and value in your CSV.")
+                print("Proceeding to display unique locations from all available sites.")
+                display_df = df
+            else:
+                print(f"Found {len(water_quality_sites_df)} water quality sites.")
+                display_df = water_quality_sites_df
+        else:
+            print(f"Warning: Column '{site_type_column_name}' not found in the CSV. Cannot filter for water quality sites.")
+            print("Proceeding to display unique locations from all available sites.")
+            display_df = df
+
+        # 2. Identify the columns that contain location information.
+        #    Common column names might be 'site_name', 'latitude', 'longitude', 'address', 'location_description'.
+        #    Replace these placeholders with the actual column names from your CSV.
+        location_columns = [
+            'station_name', # Placeholder: Please update this!
+            'latitude',     # Placeholder: Please update this!
+            'longitude'     # Placeholder: Please update this!
+            # Add or remove columns as needed, e.g., 'address', 'city', 'state'
+        ]
+
+        # Filter out location columns that do not exist in the DataFrame
+        existing_location_columns = [col for col in location_columns if col in display_df.columns]
+
+        if not existing_location_columns:
+            print("Error: No valid location columns found after checking your specified columns.")
+            print("Please ensure at least one of your specified `location_columns` exists in the CSV.")
+            print("The available columns in your CSV are:", df.columns.tolist())
+            return
+
+        # Select location information and drop duplicates
+        unique_locations = display_df[existing_location_columns].drop_duplicates()
+
+        if unique_locations.empty:
+            print("No unique location information found.")
+        else:
+            print("\nUnique Water Quality Site Locations:")
+            # Using to_string to print the entire DataFrame without truncation
+            print(unique_locations.to_string(index=False))
+
+    except FileNotFoundError:
+        print(f"Error: The file '{file_path}' was not found.")
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
+# To use this function, call it with the path to your CSV file.
+# For example:
+# get_unique_water_quality_locations('/content/station.csv')
+
+```
+
+```
+
+import pandas as pd
+import folium
+
+# Load the station data
+try:
+    df = pd.read_csv('/content/station.csv')
+    print("Successfully loaded /content/station.csv")
+except FileNotFoundError:
+    print("Error: The file '/content/station.csv' was not found.")
+    df = pd.DataFrame() # Create an empty DataFrame to prevent errors
+except Exception as e:
+    print(f"An error occurred while loading the CSV: {e}")
+    df = pd.DataFrame()
+
+```
+
+```
+
+# Identify potential latitude and longitude columns
+lat_cols = ['latitude', 'lat', 'station_latitude', 'LatitudeMeasure']
+lon_cols = ['longitude', 'lon', 'station_longitude', 'LongitudeMeasure']
+
+latitude_col = None
+longitude_col = None
+
+for col in lat_cols:
+    if col in df.columns:
+        latitude_col = col
+        break
+
+for col in lon_cols:
+    if col in df.columns:
+        longitude_col = col
+        break
+
+if latitude_col and longitude_col:
+    # Drop rows where latitude or longitude are missing
+    df_map = df.dropna(subset=[latitude_col, longitude_col]).copy()
+
+    if not df_map.empty:
+        # Get the approximate center of the stations for initial map view
+        center_lat = df_map[latitude_col].mean()
+        center_lon = df_map[longitude_col].mean()
+
+        # Create a folium map centered around the average location
+        station_map = folium.Map(location=[center_lat, center_lon], zoom_start=6)
+
+        # Add markers for each station
+        for index, row in df_map.iterrows():
+            popup_text = f"Station: {row.get('MonitoringLocationName', 'N/A')}<br>Lat: {row[latitude_col]:.2f}<br>Lon: {row[longitude_col]:.2f}"
+            folium.Marker(
+                location=[row[latitude_col], row[longitude_col]],
+                popup=popup_text,
+                tooltip=row.get('MonitoringLocationName', 'Station')
+            ).add_to(station_map)
+
+        # Display the map
+        display(station_map)
+        print(f"Map created with {len(df_map)} stations using '{latitude_col}' and '{longitude_col}' columns.")
+    else:
+        print("No valid latitude and longitude data found after dropping missing values.")
+else:
+    print("Could not find suitable latitude and/or longitude columns in the dataset.")
+    print("Available columns:", df.columns.tolist())
+    print("Please ensure your CSV has columns like 'latitude' and 'longitude' or similar.")
+
+```
+
+
+part 2 stuff:
+
+"generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results"
+
+"each site should be represented as a separate line with a different color, where the y axis represents the measured values, and the x axis represents time"
+
+"please use CharacteristicName column for the characteristics we would like to plot."
+
+"please show each characteristic on a different graph"
+
+"modify the code to ask the user for two characteristics, and to plot those on the same graph with the x axis representing time and the y axes representing the two characteristics."
+
+"do not average the value of each characteristic per date"
+
+"please generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results. each site should be represented as a separate line with a different color, where the y axis represents the measured values and the x axis represents time."
+
+"
+modify the code such that the user can ask for two characteristics at the same time. please use dots for the first characteristic, and x's for the second characteristic."
+
+"please make the same type of graph as you did when there was only one characteristic plotted against time. the only thing that needs to change is to have two characteristics plotted, not just one."
+
+"each site should be represented as a separate line with a different color. all lines for characteristic 1 should have circles over them, and all lines for characteristic 2 should have x's over them on the graph."
+
+"do not plot non-numbers, and clean the data if needed."
+
+"i do not see x's on the data points corresponding with characteristic 2."
+
+"this graph is not showing me the lines to connect each data point corresponding to a specific site."
+
+"Update the plot to connect observations for each site using the linestyle parameter"
+
+"please make the x's for characteristic 2 in the same color as it's corresponding line."
+
+```
+
+# Example usage: Replace 'YOUR_CHARACTERISTIC_1_NAME' and 'YOUR_CHARACTERISTIC_2_NAME' with desired characteristics
+plot_two_characteristics_time_series(
+    file_path='/content/narrowresult.csv',
+    characteristic_name1='Temperature, water', # e.g., 'Temperature'
+    characteristic_name2='Dissolved oxygen (DO)', # e.g., 'Dissolved oxygen (DO)'
+    characteristic_column_name='CharacteristicName',
+    value_column_name='ResultMeasureValue',
+    date_column_name='ActivityStartDate'
+)
+
+```
+
+```
+
+plot_two_characteristics_time_series(
+    file_path='/content/narrowresult.csv',
+    characteristic_name1='Temperature, water',
+    characteristic_name2='Dissolved oxygen (DO)',
+    characteristic_column_name='CharacteristicName',
+    value_column_name='ResultMeasureValue',
+    date_column_name='ActivityStartDate',
+    site_id_column_name='MonitoringLocationIdentifier'
+)
+
+```
+
+
+
+part 3 stuff:
+
+"develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a characteristic in the databases. Once a characteristic has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the characteristic within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown."
+
+we copied and pasted errors we received and asked the LLM to help us fix the error.
+
+https://bae305lab9sl.streamlit.app/
+

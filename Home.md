@@ -20,9 +20,9 @@ The goal of this lab is to develop a software using AI to create various Python 
 
 Task: Generating a Map
 
-Assembly: 
+Assembly: First, we downloaded the USGS station database given to us in the lab 9 assignment and looked through its contents in excel. Then we chose Google Colab as our IDE and located the Colab Gemeni chat window to code our Python program. 
 
-Tests:
+Tests: After opening the chat window, we input the dataset we downloaded and asked Colab Gemeni to filter the dataset for names of water quality measurement sites and display the location information for all sites without repetition. Then we asked Colab Gemeni to make a map pinpointing each station location in the database. We recorded every prompt that we asked the chat in order to get our desired result. 
 
 Task: Plotting Results from Database
 

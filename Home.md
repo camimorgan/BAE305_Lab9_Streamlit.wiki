@@ -32,9 +32,9 @@ Tests: First, we asked Colab to use our database to make a graph that plots the 
 
 Task: Developing Streamlit App
 
-Assembly:
+Assembly: We set up a streamlit account through streamlit.io, signed in with Github, and followed the rest of the setup steps in the lab 9 manual. Once we were on Streamlit's portal, we went back onto our Github tab and followed the steps in the lab 9 manual to create our app. We made sure to rename our URL to something simple and easy to type into a browser. Once the app was created properly, we clicked the pencil icon which allowed us to edit the functionalities of the app and opened up the Github Codespaces environment. 
 
-Tests:
+Tests: We first asked our LLM AI, Google Colab, to help us generate the app for Streamlit, and we copied and pasted that into our streamlit file that we created in Github. We needed to create a code that would allow our app to access both databases used in the first and second tasks, allow the user to search for a specific characteristic, display a map with the station locations pertaining to the characteristic selected, and a graph with a trendline of the contamination in each station shown on the map similar to the graph we created in our first task. Once we got a code from our first prompt in Colab, and pasted it into our streamlit file, we just used the AI environment within out app editor to debug our code to get our desired result. Just like the previous two tasks, we recorded our initial prompts and those that we used to debug our app. Lastly, we had Dr. Jarro open up our app on a browser using the simplified URL we created to test if our app worked properly. 
 
 # Results
 

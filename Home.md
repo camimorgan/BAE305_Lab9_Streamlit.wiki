@@ -20,15 +20,15 @@ The goal of this lab is to develop a software using AI to create various Python 
 
 Task: Generating a Map
 
-Assembly: First, we downloaded the USGS station database given to us in the lab 9 assignment and looked through its contents in excel. Then we chose Google Colab as our IDE and located the Colab Gemeni chat window to code our Python program. 
+Assembly: First, we downloaded the USGS station database named station.csv given to us in the lab 9 assignment and looked through its contents in excel. Then we chose Google Colab as our IDE and located the Colab Gemeni chat window to code our Python program. 
 
 Tests: After opening the chat window, we input the dataset we downloaded and asked Colab Gemeni to filter the dataset for names of water quality measurement sites and display the location information for all sites without repetition. Then we asked Colab Gemeni to make a map pinpointing each station location in the database. We recorded every prompt that we asked the chat in order to get our desired result. 
 
 Task: Plotting Results from Database
 
-Assembly:
+Assembly: We downloaded the other database named narrowresult.csv from the lab 9 assignment and opened it in excel to examine its contents. Just like the previous task, we continued to use Google Colab to generate a Python function that accesses that database and create our desired organized data. 
 
-Tests:
+Tests: First, we asked Colab to use our database to make a graph that plots the data for a specific water quality characteristic and has a different colored line for each station's data on that characteristic. The graph also needed to include the Y-axis representing the measured values and the X-axis representing time. We then asked Colab to make another graph similar to the first one, but this one would display two water quality characteristics shown on the left- and right-hand side of the graph. We continued to record our chat prompts including those that helped get the graphs to look the exact way we wanted since Colab doesn't always do exactly what you envisioned when you ask your first prompt. 
 
 Task: Developing Streamlit App
 

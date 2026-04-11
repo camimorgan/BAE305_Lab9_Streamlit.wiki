@@ -44,7 +44,7 @@ Task:
 
 # Conclusion
 
-
+The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
 
 
 

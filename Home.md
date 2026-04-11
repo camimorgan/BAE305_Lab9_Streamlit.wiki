@@ -8,11 +8,29 @@ Submitted April 13, 2026
 
 # Introduction
 
+The goal of this lab is to develop a software using AI to create various Python functions that search a database, locate specific information, and display that information in an organized manner. We used Streamlit in Python to turn scripts into interactive web applications, and we used an IDE to make a code for the Python program. 
+
 # Materials
+
+• A Computer with internet access
+
+• A Python compiler and IDE like Google Colab
 
 # Methods
 
-Task:
+Task: Generating a Map
+
+Assembly: 
+
+Tests:
+
+Task: Plotting Results from Database
+
+Assembly:
+
+Tests:
+
+Task: Developing Streamlit App
 
 Assembly:
 

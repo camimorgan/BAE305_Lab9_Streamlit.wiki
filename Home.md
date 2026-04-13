@@ -40,7 +40,9 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 **Task 1:** Generating a Map
 
-write stuff hereeeeeeeeeeeeeeeee
+write stuff here
+
+
 
 
 
@@ -53,7 +55,6 @@ _Tables 1-2: Prompts for Task 1_
 | **Goal** | To create initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition" |
-
 
 |  |  |
 | --- | --- |
@@ -236,7 +237,11 @@ else:
 
 **Task 2:** Plotting Results from Database
 
-write stuff hereeeeeeee
+write stuff here
+
+
+
+
 
 
 
@@ -245,99 +250,97 @@ _Tables 3-17: Prompts for Task 2_
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This aimed to create initial code to access the database, filter through the characteristics from the datasets, and plot their results. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results" |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | We were not specific enough in our prompt above, so this prompt aims to be more specific about the parameters we desired for our graph. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "each site should be represented as a separate line with a different color, where the y axis represents the measured values, and the x axis represents time" |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This prompt aimed to tell Gemini where to source the characteristics within the provided datasets. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please use CharacteristicName column for the characteristics we would like to plot." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | We initially attempted to plot every single characteristic on its own graph as a way to troubleshoot the code. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please show each characteristic on a different graph" |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | We wanted to change the code to allow the user to be able to choose two characteristics to plot on the same graph. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "modify the code to ask the user for two characteristics, and to plot those on the same graph with the x axis representing time and the y axes representing the two characteristics." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | We asked Gemini not to average the values for each date, since this is what it outputted initially. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "do not average the value of each characteristic per date" |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This was our attempt to "start over" with the code, since we were not seeing the results we desired from the previous prompts provided. We used a similar prompt compared to the first prompt we used in Task 2 above (Table 3). |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results. each site should be represented as a separate line with a different color, where the y axis represents the measured values and the x axis represents time." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | Here, we once again asked Gemini to plot two characteristics on the same plot instead of just one characteristic. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "modify the code such that the user can ask for two characteristics at the same time. please use dots for the first characteristic, and x's for the second characteristic." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | We were not seeing the type of graph we had initially hoped for, so we needed to clarify our expectations for our graph, which was for the graph with two characteristics to closely resemble the graph with one characteristic just before. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please make the same type of graph as you did when there was only one characteristic plotted against time. the only thing that needs to change is to have two characteristics plotted, not just one." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This prompt aimed to be more specific about how we wanted the data from each characteristic to be distinguished on the graph. The code had all x's in white, which made them hard to see to the point that we thought the code was missing the portion to make the second characteristic marked by x's. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "each site should be represented as a separate line with a different color. all lines for characteristic 1 should have circles over them, and all lines for characteristic 2 should have x's over them on the graph." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This prompt aimed to troubleshoot by double checking if this was an issue within our code. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "do not plot non-numbers, and clean the data if needed." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | In this prompt, we explicitly stated the fact that we were unable to see the x's marking the data from the second characteristic, hoping Gemini could fix it to have the x's be more visible in the outputted graph. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "i do not see x's on the data points corresponding with characteristic 2." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This prompt aimed to reconnect each data point from the same location and characteristic, as our previous prompts somehow erased this aspect of the graph. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "this graph is not showing me the lines to connect each data point corresponding to a specific site." |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | This prompt was more specific about the desired outcome of our graph. |
 | **Model** | Gemini 2.5 Flash|
 | **Prompt** | "Update the plot to connect observations for each site using the linestyle parameter" |
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
+| **Goal** | Once again, we could not see the x's for characteristic 2 lines, so we clarified our desire to see the x's more clearly in this prompt. |
 | **Model** | Gemini 2.5 Flash|
 | **Prompt** | "please make the x's for characteristic 2 in the same color as it's corresponding line." |
 
-_Figure 3: _
+_Figure 3: Screenshot of our graph plotting Temperature and Dissolved Oxygen (DO) on a single graph._
 
 ![IMG3](https://github.com/user-attachments/assets/f8474ef8-ce2b-4ae8-abb3-f2cfe155fb33)
-
-
 
 _Code 4_
 
@@ -370,24 +373,17 @@ plot_two_characteristics_time_series(
 
 ```
 
-
-
-
-
-
-
-
-
-
 **Task 3:** Developing Streamlit App
 
-write stuff hereeeeeeee
+write stuff here
 
 
 
 
 
-insert screenshots here
+
+
+
 
 _Table 18: Prompts for Task 3_
 

@@ -42,6 +42,8 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 write hereeeeeeeeeeeeeeeee
 
+_Tables 1-2: Prompts for Task 1_
+
 |  |  |
 | --- | --- |
 | **Goal** | To create initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
@@ -57,11 +59,11 @@ write hereeeeeeeeeeeeeeeee
 
 ![IMG1](https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9)
 
-_Figure 1: _
+_Figure 1: Screenshot of the Google Colab utilized, parts of used code and Gemini chat can be seen in image as well._
 
 ![IMG2](https://github.com/user-attachments/assets/b4eb82bf-a807-4dfe-80e4-d823f74ec07e)
 
-_Figure 2: _
+_Figure 2: Map pinpointing all locations listed in supplied datasets_
 
 _Code 1_
 
@@ -240,6 +242,8 @@ write stuff hereeeeeeee
 
 insert screenshots here
 
+_Tables 3-17: Prompts for Task 2_
+
 |  |  |
 | --- | --- |
 | **Goal** | here |
@@ -378,6 +382,7 @@ write stuff hereeeeeeee
 
 insert screenshots here
 
+_Table 18: Prompts for Task 3_
 
 |  |  |
 | --- | --- |

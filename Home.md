@@ -40,20 +40,22 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 Task: Generating a Map
 
+write hereeeeeeeeeeeeeeeee
+
 |  |  |
 | --- | --- |
-| **Goal** | To create an initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
-| **Model** | here |
+| **Goal** | To create initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
+| **Model** | Gemini 2.5 Flash|
 | **Prompt** | "generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition" |
 
 
 |  |  |
 | --- | --- |
-| **Goal** | here |
-| **Model** | here |
+| **Goal** | Our first prompt did not output in the correct format, so we needed to tell Gemini once again to create a map to pinpoint each station listed in the datasets provided, asking this in a different way. |
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "create a map that pinpoints every station in the database" |
 
-**Code 1**
+_Code 1_
 
 ```
 
@@ -145,43 +147,7 @@ def get_unique_water_quality_locations(file_path):
 # get_unique_water_quality_locations('/content/station.csv')
 
 ```
-
-
-
-
-
-Task: Plotting Results from Database
-
-Task: Developing Streamlit App
-
-
-
-
-
-
-
-# Discussion
-
-# Conclusion
-
-The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
-
-https://bae305lab9sl.streamlit.app/
-
-
-
-
-
-
-part one stuff:
-
-
-"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
-
-"create a map that pinpoints every station in the database"
-
-insert screenshots here
-
+_Code 2_
 
 ```
 
@@ -252,6 +218,43 @@ else:
     print("Please ensure your CSV has columns like 'latitude' and 'longitude' or similar.")
 
 ```
+
+
+
+
+
+Task: Plotting Results from Database
+
+Task: Developing Streamlit App
+
+
+
+
+
+
+
+# Discussion
+
+# Conclusion
+
+The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
+
+https://bae305lab9sl.streamlit.app/
+
+
+
+
+
+
+part one stuff:
+
+
+"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
+
+"create a map that pinpoints every station in the database"
+
+insert screenshots here
+
 
 
 

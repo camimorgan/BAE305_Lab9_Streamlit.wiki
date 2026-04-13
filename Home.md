@@ -1,4 +1,4 @@
-![alt](url)# Laboratory Report for Lab 9 of BAE305 Spring 2026
+Laboratory Report for Lab 9 of BAE305 Spring 2026
 
 # Lab 9 – Python and AI
 
@@ -57,9 +57,11 @@ write hereeeeeeeeeeeeeeeee
 
 ![IMG1](https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9)
 
-
 _Figure 1: _
 
+![IMG2](https://github.com/user-attachments/assets/b4eb82bf-a807-4dfe-80e4-d823f74ec07e)
+
+_Figure 2: _
 
 _Code 1_
 

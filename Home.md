@@ -55,9 +55,9 @@ write hereeeeeeeeeeeeeeeee
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "create a map that pinpoints every station in the database" |
 
-<img width="1916" height="1097" alt="download" src="https://github.com/user-attachments/assets/f311703c-8ab5-43b6-9cfa-76e491c39324" />
+<img width="1916" height="1097" alt="download" src="https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9" />
 
-<img width="784" height="466" alt="download" src="https://github.com/user-attachments/assets/55507b11-a917-4e0f-b5b3-82eb6ef70dc5" />
+_Figure 1: _
 
 
 _Code 1_

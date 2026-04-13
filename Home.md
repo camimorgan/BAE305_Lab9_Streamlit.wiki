@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 9 of BAE305 Spring 2026
+![alt](url)# Laboratory Report for Lab 9 of BAE305 Spring 2026
 
 # Lab 9 – Python and AI
 
@@ -55,7 +55,8 @@ write hereeeeeeeeeeeeeeeee
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "create a map that pinpoints every station in the database" |
 
-<img width="1916" height="1097" alt="download" src="https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9" />
+![IMG1](https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9)
+
 
 _Figure 1: _
 

@@ -45,6 +45,7 @@ Task:
 **Table 3. Voltage Measurements**
 
 
+|  |  |
 | --- | --- |
 | **Goal** | here |
 | **Model** | here |

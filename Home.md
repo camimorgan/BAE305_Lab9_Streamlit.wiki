@@ -40,7 +40,11 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 **Task 1:** Generating a Map
 
-write hereeeeeeeeeeeeeeeee
+write stuff hereeeeeeeeeeeeeeeee
+
+
+
+
 
 _Tables 1-2: Prompts for Task 1_
 
@@ -57,13 +61,13 @@ _Tables 1-2: Prompts for Task 1_
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "create a map that pinpoints every station in the database" |
 
-![IMG1](https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9)
-
 _Figure 1: Screenshot of the Google Colab utilized, parts of used code and Gemini chat can be seen in image as well._
 
-![IMG2](https://github.com/user-attachments/assets/b4eb82bf-a807-4dfe-80e4-d823f74ec07e)
+![IMG1](https://github.com/user-attachments/assets/1081b0b0-21b9-4cf0-8370-07e1a586d6c9)
 
-_Figure 2: Map pinpointing all locations listed in supplied datasets_
+_Figure 2: Map pinpointing all locations from the supplied datasets._
+
+![IMG2](https://github.com/user-attachments/assets/b4eb82bf-a807-4dfe-80e4-d823f74ec07e)
 
 _Code 1_
 
@@ -230,17 +234,12 @@ else:
 
 ```
 
-
-
-
-
-
-
 **Task 2:** Plotting Results from Database
 
 write stuff hereeeeeeee
 
-insert screenshots here
+
+
 
 _Tables 3-17: Prompts for Task 2_
 
@@ -334,6 +333,10 @@ _Tables 3-17: Prompts for Task 2_
 | **Model** | Gemini 2.5 Flash|
 | **Prompt** | "please make the x's for characteristic 2 in the same color as it's corresponding line." |
 
+_Figure 3: _
+
+![IMG3](https://github.com/user-attachments/assets/f8474ef8-ce2b-4ae8-abb3-f2cfe155fb33)
+
 
 
 _Code 4_
@@ -379,6 +382,10 @@ plot_two_characteristics_time_series(
 **Task 3:** Developing Streamlit App
 
 write stuff hereeeeeeee
+
+
+
+
 
 insert screenshots here
 

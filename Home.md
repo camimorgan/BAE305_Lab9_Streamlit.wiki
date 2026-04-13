@@ -18,19 +18,19 @@ The goal of this lab is to develop a software using AI to create various Python 
 
 # Methods
 
-**Task 1**: Generating a Map
+**Task 1:** Generating a Map
 
 Assembly: First, we downloaded the USGS station database named station.csv given to us in the lab 9 assignment and looked through its contents in excel. Then we chose Google Colab as our IDE and located the Colab Gemeni chat window to code our Python program. 
 
 Tests: After opening the chat window, we input the dataset we downloaded and asked Colab Gemeni to filter the dataset for names of water quality measurement sites and display the location information for all sites without repetition. Then we asked Colab Gemeni to make a map pinpointing each station location in the database. We recorded every prompt that we asked the chat in order to get our desired result. 
 
-**Task 2**: Plotting Results from Database
+**Task 2:** Plotting Results from Database
 
 Assembly: We downloaded the other database named narrowresult.csv from the lab 9 assignment and opened it in excel to examine its contents. Just like the previous task, we continued to use Google Colab to generate a Python function that accesses that database and create our desired organized data. 
 
 Tests: First, we asked Colab to use our database to make a graph that plots the data for a specific water quality characteristic and has a different colored line for each station's data on that characteristic. The graph also needed to include the Y-axis representing the measured values and the X-axis representing time. We then asked Colab to make another graph similar to the first one, but this one would display two water quality characteristics shown on the left- and right-hand side of the graph. We continued to record our chat prompts including those that helped get the graphs to look the exact way we wanted since Colab doesn't always do exactly what you envisioned when you ask your first prompt. 
 
-Task 3: Developing Streamlit App
+**Task 3:** Developing Streamlit App
 
 Assembly: We set up a streamlit account through streamlit.io, signed in with Github, and followed the rest of the setup steps in the lab 9 manual. Once we were on Streamlit's portal, we went back onto our Github tab and followed the steps in the lab 9 manual to create our app. We made sure to rename our URL to something simple and easy to type into a browser. Once the app was created properly, we clicked the pencil icon which allowed us to edit the functionalities of the app and opened up the Github Codespaces environment. 
 
@@ -38,7 +38,7 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 # Results
 
-Task 1: Generating a Map
+**Task 1:** Generating a Map
 
 write hereeeeeeeeeeeeeeeee
 
@@ -54,6 +54,11 @@ write hereeeeeeeeeeeeeeeee
 | **Goal** | Our first prompt did not output in the correct format, so we needed to tell Gemini once again to create a map to pinpoint each station listed in the datasets provided, asking this in a different way. |
 | **Model** | Gemini 2.5 Flash |
 | **Prompt** | "create a map that pinpoints every station in the database" |
+
+<img width="1916" height="1097" alt="download" src="https://github.com/user-attachments/assets/f311703c-8ab5-43b6-9cfa-76e491c39324" />
+
+<img width="784" height="466" alt="download" src="https://github.com/user-attachments/assets/55507b11-a917-4e0f-b5b3-82eb6ef70dc5" />
+
 
 _Code 1_
 
@@ -226,88 +231,89 @@ else:
 
 
 
-Task 2: Plotting Results from Database
+**Task 2:** Plotting Results from Database
 
 write stuff hereeeeeeee
+
+insert screenshots here
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results" |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "each site should be represented as a separate line with a different color, where the y axis represents the measured values, and the x axis represents time" |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please use CharacteristicName column for the characteristics we would like to plot." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please show each characteristic on a different graph" |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "modify the code to ask the user for two characteristics, and to plot those on the same graph with the x axis representing time and the y axes representing the two characteristics." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "do not average the value of each characteristic per date" |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results. each site should be represented as a separate line with a different color, where the y axis represents the measured values and the x axis represents time." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "modify the code such that the user can ask for two characteristics at the same time. please use dots for the first characteristic, and x's for the second characteristic." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "please make the same type of graph as you did when there was only one characteristic plotted against time. the only thing that needs to change is to have two characteristics plotted, not just one." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "each site should be represented as a separate line with a different color. all lines for characteristic 1 should have circles over them, and all lines for characteristic 2 should have x's over them on the graph." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "do not plot non-numbers, and clean the data if needed." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "i do not see x's on the data points corresponding with characteristic 2." |
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "this graph is not showing me the lines to connect each data point corresponding to a specific site." |
-
 
 |  |  |
 | --- | --- |
@@ -323,84 +329,7 @@ write stuff hereeeeeeee
 
 
 
-
-
-
-
-
-
-
-
-
-
-Task 3: Developing Streamlit App
-
-
-
-
-
-
-
-# Discussion
-
-# Conclusion
-
-The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
-
-https://bae305lab9sl.streamlit.app/
-
-
-
-
-
-
-part one stuff:
-
-
-"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
-
-"create a map that pinpoints every station in the database"
-
-insert screenshots here
-
-
-
-
-
-
-
-part 2 stuff:
-
-"generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results"
-
-"each site should be represented as a separate line with a different color, where the y axis represents the measured values, and the x axis represents time"
-
-"please use CharacteristicName column for the characteristics we would like to plot."
-
-"please show each characteristic on a different graph"
-
-"modify the code to ask the user for two characteristics, and to plot those on the same graph with the x axis representing time and the y axes representing the two characteristics."
-
-"do not average the value of each characteristic per date"
-
-"please generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results. each site should be represented as a separate line with a different color, where the y axis represents the measured values and the x axis represents time."
-
-"
-modify the code such that the user can ask for two characteristics at the same time. please use dots for the first characteristic, and x's for the second characteristic."
-
-"please make the same type of graph as you did when there was only one characteristic plotted against time. the only thing that needs to change is to have two characteristics plotted, not just one."
-
-"each site should be represented as a separate line with a different color. all lines for characteristic 1 should have circles over them, and all lines for characteristic 2 should have x's over them on the graph."
-
-"do not plot non-numbers, and clean the data if needed."
-
-"i do not see x's on the data points corresponding with characteristic 2."
-
-"this graph is not showing me the lines to connect each data point corresponding to a specific site."
-
-"Update the plot to connect observations for each site using the linestyle parameter"
-
-"please make the x's for characteristic 2 in the same color as it's corresponding line."
+_Code 4_
 
 ```
 
@@ -415,6 +344,7 @@ plot_two_characteristics_time_series(
 )
 
 ```
+_Code 5_
 
 ```
 
@@ -432,11 +362,42 @@ plot_two_characteristics_time_series(
 
 
 
-part 3 stuff:
 
-"develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a characteristic in the databases. Once a characteristic has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the characteristic within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown."
+
+
+
+
+
+
+**Task 3:** Developing Streamlit App
+
+write stuff hereeeeeeee
+
+insert screenshots here
+
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | here |
+| **Prompt** | "develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a characteristic in the databases. Once a characteristic has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the characteristic within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown." |
 
 we copied and pasted errors we received and asked the LLM to help us fix the error.
 
 https://bae305lab9sl.streamlit.app/
 
+
+
+
+
+
+
+
+
+# Discussion
+
+# Conclusion
+
+The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
+
+https://bae305lab9sl.streamlit.app/

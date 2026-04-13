@@ -40,10 +40,6 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 Task: Generating a Map
 
-Task: Plotting Results from Database
-
-Task: Developing Streamlit App
-
 |  |  |
 | --- | --- |
 | **Goal** | To create an initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
@@ -57,35 +53,7 @@ Task: Developing Streamlit App
 | **Model** | here |
 | **Prompt** | "create a map that pinpoints every station in the database" |
 
-
-
-
-
-
-# Discussion
-
-# Conclusion
-
-The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
-
-
-
-
-
-
-
-https://bae305lab9sl.streamlit.app/
-
-
-
-part one stuff:
-
-
-"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
-
-"create a map that pinpoints every station in the database"
-
-insert screenshots here
+**Code 1**
 
 ```
 
@@ -177,6 +145,43 @@ def get_unique_water_quality_locations(file_path):
 # get_unique_water_quality_locations('/content/station.csv')
 
 ```
+
+
+
+
+
+Task: Plotting Results from Database
+
+Task: Developing Streamlit App
+
+
+
+
+
+
+
+# Discussion
+
+# Conclusion
+
+The main takeaways from this lab are that we learned to use AI to help us code using Python functions, analyze and organize data from datasets, and use Streamlit to create an app. We realized that coding nowadays is so much easier and faster than it has been because of AI, and we feel more capable in our coding capabilities and our abilities to ask specific prompts to AI to get a desired result. 
+
+https://bae305lab9sl.streamlit.app/
+
+
+
+
+
+
+part one stuff:
+
+
+"generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition"
+
+"create a map that pinpoints every station in the database"
+
+insert screenshots here
+
 
 ```
 

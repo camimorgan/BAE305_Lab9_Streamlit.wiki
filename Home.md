@@ -38,18 +38,26 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 # Results
 
-Task:
+Task: Generating a Map
 
+Task: Plotting Results from Database
 
+Task: Developing Streamlit App
 
-**Table 3. Voltage Measurements**
+|  |  |
+| --- | --- |
+| **Goal** | To create an initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
+| **Model** | here |
+| **Prompt** | "generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition" |
 
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
 | **Model** | here |
-| **Prompt** | here |
+| **Prompt** | "create a map that pinpoints every station in the database" |
+
+
 
 
 
@@ -239,6 +247,10 @@ else:
     print("Please ensure your CSV has columns like 'latitude' and 'longitude' or similar.")
 
 ```
+
+
+
+
 
 
 part 2 stuff:

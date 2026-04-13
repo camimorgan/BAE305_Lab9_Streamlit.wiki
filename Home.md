@@ -40,6 +40,20 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 Task:
 
+
+
+**Table 3. Voltage Measurements**
+
+
+| Command | Description |
+| --- | --- |
+| **Goal** | here |
+| **Model** | here |
+| **Prompt** | here |
+
+
+
+
 # Discussion
 
 # Conclusion

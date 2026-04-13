@@ -18,19 +18,19 @@ The goal of this lab is to develop a software using AI to create various Python 
 
 # Methods
 
-Task: Generating a Map
+Task 1: Generating a Map
 
 Assembly: First, we downloaded the USGS station database named station.csv given to us in the lab 9 assignment and looked through its contents in excel. Then we chose Google Colab as our IDE and located the Colab Gemeni chat window to code our Python program. 
 
 Tests: After opening the chat window, we input the dataset we downloaded and asked Colab Gemeni to filter the dataset for names of water quality measurement sites and display the location information for all sites without repetition. Then we asked Colab Gemeni to make a map pinpointing each station location in the database. We recorded every prompt that we asked the chat in order to get our desired result. 
 
-Task: Plotting Results from Database
+Task 2: Plotting Results from Database
 
 Assembly: We downloaded the other database named narrowresult.csv from the lab 9 assignment and opened it in excel to examine its contents. Just like the previous task, we continued to use Google Colab to generate a Python function that accesses that database and create our desired organized data. 
 
 Tests: First, we asked Colab to use our database to make a graph that plots the data for a specific water quality characteristic and has a different colored line for each station's data on that characteristic. The graph also needed to include the Y-axis representing the measured values and the X-axis representing time. We then asked Colab to make another graph similar to the first one, but this one would display two water quality characteristics shown on the left- and right-hand side of the graph. We continued to record our chat prompts including those that helped get the graphs to look the exact way we wanted since Colab doesn't always do exactly what you envisioned when you ask your first prompt. 
 
-Task: Developing Streamlit App
+Task 3: Developing Streamlit App
 
 Assembly: We set up a streamlit account through streamlit.io, signed in with Github, and followed the rest of the setup steps in the lab 9 manual. Once we were on Streamlit's portal, we went back onto our Github tab and followed the steps in the lab 9 manual to create our app. We made sure to rename our URL to something simple and easy to type into a browser. Once the app was created properly, we clicked the pencil icon which allowed us to edit the functionalities of the app and opened up the Github Codespaces environment. 
 
@@ -38,14 +38,14 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 # Results
 
-Task: Generating a Map
+Task 1: Generating a Map
 
 write hereeeeeeeeeeeeeeeee
 
 |  |  |
 | --- | --- |
 | **Goal** | To create initial code to analyze the documents we uploaded and output a map with every listed location on said map. |
-| **Model** | Gemini 2.5 Flash|
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "generate a python function that accesses the database, filters for the names of water quality sites, and displays the location information for all sites without repetition" |
 
 
@@ -224,9 +224,116 @@ else:
 
 
 
-Task: Plotting Results from Database
 
-Task: Developing Streamlit App
+
+Task 2: Plotting Results from Database
+
+write stuff hereeeeeeee
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results" |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "each site should be represented as a separate line with a different color, where the y axis represents the measured values, and the x axis represents time" |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "please use CharacteristicName column for the characteristics we would like to plot." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "please show each characteristic on a different graph" |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "modify the code to ask the user for two characteristics, and to plot those on the same graph with the x axis representing time and the y axes representing the two characteristics." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "do not average the value of each characteristic per date" |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "please generate a python function that accesses the database, filters for a desired water quality characteristic, and plots the results. each site should be represented as a separate line with a different color, where the y axis represents the measured values and the x axis represents time." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "modify the code such that the user can ask for two characteristics at the same time. please use dots for the first characteristic, and x's for the second characteristic." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "please make the same type of graph as you did when there was only one characteristic plotted against time. the only thing that needs to change is to have two characteristics plotted, not just one." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "each site should be represented as a separate line with a different color. all lines for characteristic 1 should have circles over them, and all lines for characteristic 2 should have x's over them on the graph." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "do not plot non-numbers, and clean the data if needed." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "i do not see x's on the data points corresponding with characteristic 2." |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "this graph is not showing me the lines to connect each data point corresponding to a specific site." |
+
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "Update the plot to connect observations for each site using the linestyle parameter" |
+
+|  |  |
+| --- | --- |
+| **Goal** | here |
+| **Model** | Gemini 2.5 Flash|
+| **Prompt** | "please make the x's for characteristic 2 in the same color as it's corresponding line." |
+
+
+
+
+
+
+
+
+
+
+
+
+
+Task 3: Developing Streamlit App
 
 
 

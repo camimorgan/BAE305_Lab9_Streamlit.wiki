@@ -1,4 +1,4 @@
-Laboratory Report for Lab 9 of BAE305 Spring 2026
+# Laboratory Report for Lab 9 of BAE305 Spring 2026
 
 # Lab 9 – Python and AI
 

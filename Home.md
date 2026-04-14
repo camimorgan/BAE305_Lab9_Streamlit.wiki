@@ -40,7 +40,7 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 **Task 1:** Generating a Map
 
-This task was a great introduction to using Google Colab as well as Gemini to assist us with creating effective code. After linking both of the supplemental data sets, we worked with Gemini to figure out how to produce the map that we wanted for this Task in the lab manual. After a few attempts and prompts to give to Gemini, we were quickly able to build and run code to produce a map that would put each location from the datasets onto it with a marker. With this task, we began to learn how to word our prompts into Gemini to make sure our needs for the outcome were communicated. The prompts, screenshots of the map, and code used can be found below.
+This task was a great introduction to using Google Colab as well as Gemini to assist us with creating effective code. After linking the station.csv supplemental data sets, we worked with Gemini to figure out how to produce the map that we wanted for this Task in the lab manual. After a few attempts and prompts to give to Gemini, we were quickly able to build and run code to produce a map that would put each location from the dataset onto it with a marker. With this task, we began to learn how to word our prompts into Gemini to make sure our needs for the outcome were communicated. The prompts we used, the goal for each prompt, screenshots of the map, and the code used for this task can be found below.
 
 _Tables 1-2: Prompts for Task 1_
 
@@ -231,14 +231,7 @@ else:
 
 **Task 2:** Plotting Results from Database
 
-write stuff here
-
-
-
-
-
-
-
+First, we linked the narrowresult.csv file so we could use data from this set in addition to the station.csv file. The goal of this task was to be able to extract specific information from a large dataset, in this case to create a graph containing data from two different Characteristics from the data set. Unlike with the first task, this task required more troubleshooting and communication with the Gemini tool to produce code that would extract information regarding two characteristics, then graphing them in a clear and easily readable way. Below, we included all of our prompts to Gemini, including a brief statement outlining the goal for that prompt (see Tables listed below). For this entire process thus far, we utilized Gemini 2.5 Flash. This task was a great opportunity for us to fine tune our prompts to Gemini to make sure our thoughts were communicated clear enough for Gemini to understand. After this process, we were able to successfully create code to analyze the given data set and produce a graph which displays Temperature and Dissolved Oxygen (DO) sorted by location, which can be found below in Figure 3. Our corresponding code can be found below as well.
 
 _Tables 3-17: Prompts for Task 2_
 
@@ -369,37 +362,23 @@ plot_two_characteristics_time_series(
 
 **Task 3:** Developing Streamlit App
 
-write stuff here
-
-
-
-
-
-
-
-
+This task asked us to create a Streamlit app that allows the user to choose from a list of characteristics from uploaded datasets, select the desired ranges for that characteristic, and display a map showing the locations of stations where characteristics of that range are present during the time frame. After setting up the Streamlit environment and creating a new Github repository, we asked Gemini within the same Google Colab workspace to create a Streamlit app to allow the user to upload previously used databases, modify the ranges, and update a map with locations showing stations where those characteristics were present during the time frame. Our exact prompt can be found below in Table 18. After this, we pasted the result into the streamlit_app.py file. At this point, we needed to make sure all the required libraries were installed to be used for our app. Using the local chat within the editing space for the Streamlit app, we worked to figure out which libraries we were missing, and allowed it to install these libraries. Since we worked through every error message the chat box gave us without typing worded prompts into the chat box, there are no additional prompts listed below for this task. One at a time, we worked through fixing each error to make sure the app would function properly in the Simple Browser. In the requirements.txt tab in this repository, each of our utilized libraries can be found in list form. After all error messages were gone and the app functioned properly in the Simple Browser, we were ready to run the app, and allow Dr. Jarro to use the app on his personal device. All files used for this Task can be found within this repository. The prompt we used can be found below. Finally, there is a link to our Streamlit app that can also be found below.
 
 _Table 18: Prompts for Task 3_
 
 |  |  |
 | --- | --- |
 | **Goal** | here |
-| **Model** | here |
+| **Model** | Gemini 2.5 Flash |
 | **Prompt** | "develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a characteristic in the databases. Once a characteristic has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the characteristic within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown." |
 
-we copied and pasted errors we received and asked the LLM to help us fix the error.
+Within the workspace for the Streamlit app, we worked through any error messages we received to finally produce a working app. No additional prompts were used to accomplish this. Each time an error message popped up, we allowed the local AI tool to carry out its recommended function to resolve the error each time. 
 
 https://bae305lab9sl.streamlit.app/
 
-
-
-
-
-
-
-
-
 # Discussion
+
+here
 
 # Conclusion
 

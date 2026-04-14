@@ -40,13 +40,7 @@ Tests: We first asked our LLM AI, Google Colab, to help us generate the app for 
 
 **Task 1:** Generating a Map
 
-write stuff here
-
-
-
-
-
-
+This task was a great introduction to using Google Colab as well as Gemini to assist us with creating effective code. After linking both of the supplemental data sets, we worked with Gemini to figure out how to produce the map that we wanted for this Task in the lab manual. After a few attempts and prompts to give to Gemini, we were quickly able to build and run code to produce a map that would put each location from the datasets onto it with a marker. With this task, we began to learn how to word our prompts into Gemini to make sure our needs for the outcome were communicated. The prompts, screenshots of the map, and code used can be found below.
 
 _Tables 1-2: Prompts for Task 1_
 

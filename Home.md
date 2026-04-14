@@ -596,7 +596,7 @@ else:
 
 # Discussion
 
-here
+Each task required us to utilize an AI tool to assist us with code creation and troubleshooting to produce a certain outcome, depending on the task. We were able to successfully carry out each task, though some proved to be easier than others. For example, in Task 3, we would have had fewer error messages within the workspace of our Streamlit app if we initially included all required libraries within our requirements.txt file in this repository. The AI tools were essential to help us work through each error message and decipher what our code was missing. Each task was a learning point to allow us to better work with AI tools to assist us with creating code in the future. Gemini proved to be a great help with our code in Google Colab, and the local AI tool within the Streamlit workspace was also very helpful. We learned how to navigate specific wording of our prompts to Gemini to be able to communicate what our specific goal was. When we were specific enough with our prompts, for example our prompt used in Table 18, Gemini was easily able to create the app we required for the task with no clarification needed. In the prompts found underneath Task 2, however, much rewording and numerous prompts were required for us to eventually create a graph with the two chosen characteristics displayed.
 
 # Conclusion
 
